@@ -1,0 +1,8 @@
+{
+  "name": "estudio-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Canción MP3 + imágenes → vídeo MP4 animado para YouTube, todo en el navegador",
+  "scripts": { "build": "node build.js" },
+  "devDependencies": { "mp4-muxer": "5.2.2" }
+}
